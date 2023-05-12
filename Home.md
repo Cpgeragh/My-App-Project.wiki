@@ -36,7 +36,7 @@ You can get back to the home menu by clicking home at the top left of the screen
 
 ![image](https://github.com/Cpgeragh/My-App-Project/assets/121924137/7bce47d4-0e53-47d0-bef9-256a53e3461a)
 
-**5.** Unfortunately, the movie functionality is currently bugged and is not working correctly.
+**5.** Unfortunately, the movie functionality is currently bugged and is not working correctly, the API is implemented but the button won't route to the Movie page.
 
 ![image](https://github.com/Cpgeragh/My-App-Project/assets/121924137/8a9b095a-1485-45bc-95d3-2dded08e3d51)
 
